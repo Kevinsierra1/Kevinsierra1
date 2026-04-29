@@ -10,7 +10,7 @@
  ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝ ╚═════╝      ╚══╝╚══╝  ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═════╝ 
 ```
 
-# 👋 Hola, soy **Tu Nombre**
+# 👋 Hola, soy **Kevin Sierra**
 
 ### `> Fullstack Developer` · JavaScript · Python · C# · MySQL
 
@@ -103,10 +103,9 @@ $ cat about.txt
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU_USUARIO)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu@email.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-58a6ff?style=for-the-badge&logo=safari&logoColor=white)](https://tu-portfolio.com)
-[![Twitter](https://img.shields.io/badge/Twitter%20%2F%20X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/TU_USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-sierra-leon/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](sierrakevin275@:tu@email.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-58a6ff?style=for-the-badge&logo=safari&logoColor=white)](portafolio-kevin-sierra.netlify.app)
 
 </div>
 
@@ -116,6 +115,5 @@ $ cat about.txt
 
 ⚡ *Made with passion & too much coffee* ⚡
 
-![Profile Views](https://komarev.com/ghpvc/?username=TU_USUARIO&color=58a6ff&style=flat-square&label=Profile+Views)
 
 </div>
